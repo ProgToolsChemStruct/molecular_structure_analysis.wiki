@@ -1,0 +1,3 @@
+Welcome to the chemistry_structure_shit wiki!
+
+This is a program which goes through a optimized Gaussian09 Output file and finds the x,y,z  Cartesian coordinates of the atoms in a molecule and the identities of the each atom. This program then calculates which atoms are bound to other atoms based on atomic distances, bond length, bond angles, and dihedral angles. Clink on the links below to learn more about the a specific aspects.     
