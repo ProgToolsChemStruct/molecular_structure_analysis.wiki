@@ -1,0 +1,11 @@
+# Bond Order #
+Some atoms are capable of existing with one or more chemical bonds.  The total number of chemical bonds between two atoms is called the _bond order_.  For many molecules, the bond order is an integeric number; however, due to various physical phenomena such as resonance or non-classical bonding, the bond order may be non-integeric.  In general, bond order may be used to indicate the stability of a bond between its respective atoms (i.e. stronger bonds have a larger bond order).
+
+___
+![](http://web.chem.ucla.edu/~harding/IGOC/B/bond_order01.png)
+___
+Several methods may be used to calculate bond order depending on the methodology and definitions used, such as the [Molecular Orbital Theory](http://chemed.chem.purdue.edu/genchem/topicreview/bp/ch8/mo.html#bond) derivation or the more debated [Quantum Mechanical](http://goldbook.iupac.org/html/B/BT07005.html) derivation.
+
+For the purposes of this program, bond order will be inductively predicted via distance criterion to other atoms and the identities of said atoms.  For example, a hydrogen will be expected to be bound to only a single other entity and will thus have a bond order of one.  Oxygen, on the other hand, may be bound to one or two entities.  If two atoms are within bonding distance to the oxygen, the program will predict oxygen to have two single bonds.  If, however, only one atom is within bonding distance to the oxygen, the program will predict a double bond between the two atoms.
+
+**_Note: This program is not suitable for detecting non-classical bonding between atoms.  Phenomena include, but are not limited to the following: Non-classical carbocations ([2-Norbornyl cation example](https://upload.wikimedia.org/wikipedia/commons/e/e0/Norbornyl_Cation_Resonance_Depiction.png)), Transition states containing sigma bond metasthetic complexes ([Sigma bond metathesis example](https://upload.wikimedia.org/wikipedia/commons/0/05/Sigma_bond_metathesis.png)), Quadruple, [Quintuple](http://skmclasses.weebly.com/uploads/3/9/1/7/39174177/7280781.jpg), and greater bond orders._**
