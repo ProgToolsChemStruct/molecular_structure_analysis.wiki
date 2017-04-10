@@ -7,4 +7,4 @@
   * [Bond Order](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Bond-Order)
   * [Torsional Angle]()
   * [Dihedral Angle]()
-  * [Center of Mass]()
+  * [Center of Mass](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Center-of-Mass)
