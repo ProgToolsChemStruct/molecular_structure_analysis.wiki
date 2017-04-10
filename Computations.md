@@ -8,7 +8,7 @@ Goat is capable of performing a variety of structural and physical properties re
 
 [Bond Angle](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Bond-Angle)
 
-[Dihedral Angle]()
+[Dihedral Angle](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Dihedral-Angle)
 
 [Center of Mass](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Center-of-Mass)
 
