@@ -10,5 +10,5 @@ Goat is capable of performing a variety of structural and physical properties re
 
 [Dihedral Angle]()
 
-[Center of Mass]()
+[Center of Mass](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Center-of-Mass)
 
