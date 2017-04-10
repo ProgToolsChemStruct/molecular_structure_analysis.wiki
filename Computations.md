@@ -4,11 +4,11 @@ Goat is capable of performing a variety of structural and physical properties re
 
 [Bond Length](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Bond-Length)
 
-Bond Order
+[Bond Order](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Bond-Order)
 
-Torsional Angle
+[Torsional Angle]()
 
-Dihedral Angle
+[Dihedral Angle]()
 
-Center of Mass
+[Center of Mass]()
 
