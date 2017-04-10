@@ -5,6 +5,6 @@
 * [**Computations**](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Computations)
   * [Bond Length](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Bond-Length)
   * [Bond Order](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Bond-Order)
-  * [Torsional Angle]()
+  * [Bond Angle]()
   * [Dihedral Angle]()
   * [Center of Mass](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Center-of-Mass)
