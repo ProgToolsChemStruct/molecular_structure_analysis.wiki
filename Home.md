@@ -1,3 +1,14 @@
-Welcome to the chemistry_structure_shit wiki!
+# **Gaussian Optimization Analytical Tool** #
 
-This is a program which goes through a optimized Gaussian09 Output file and finds the x,y,z  Cartesian coordinates of the atoms in a molecule and the identities of the each atom. This program then calculates which atoms are bound to other atoms based on atomic distances, bond length, bond angles, and dihedral angles. Clink on the links below to learn more about the a specific aspects.     
+Welcome to the wiki for the **Gaussian Optimization Analytical Tool (GOAT)**!
+
+This program is designed to extract the atomic coordinates within an optimized Gaussian09 Vibrational Frequency Output file and output two files: 
+* An small file containing the total atoms within the model and their identities and Cartesian coordinates. This file may be used as an "inputfile" for other programs.
+* An output file containing various structural and physical properties among the model's atoms and of the model itself.
+
+Further information on how to use GOAT and the computations performed by this program may be found on the linked pages.
+
+Additional information and questions may be addressed by contacting the contributors to this program.
+
+
+![](http://csb.stanford.edu/~koehl/ProModel/images/protein_dihed.jpg)
