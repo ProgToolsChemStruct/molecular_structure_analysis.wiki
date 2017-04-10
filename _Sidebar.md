@@ -4,7 +4,7 @@
 * [**Input Requirements and Compiling**](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Input-Requirements-and-Compiling)
 * [**Computations**](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Computations)
   * [Bond Length](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Bond-Length)
-  * [Bond Order]()
+  * [Bond Order](https://github.com/ProgToolsChemStruct/chemistry_structure_shit/wiki/Bond-Order)
   * [Torsional Angle]()
   * [Dihedral Angle]()
   * [Center of Mass]()
