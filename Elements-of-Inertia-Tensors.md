@@ -1,0 +1,1 @@
+The elements of inertia tensors were calculated and put into a matrix. However the matrix wasn't diagonalized or sorted to give the principal moments of inertia.  
